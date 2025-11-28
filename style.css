@@ -1,0 +1,782 @@
+* {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+html, body {
+    overflow-x: hidden;
+ } 
+
+
+
+body {
+    margin: 0;
+    font-family: "Arial", sans-serif;
+    background-color: #eaf4f6;
+    color: #003347;
+    /* overflow-x: hidden; */
+}
+
+
+.navbar {
+    /* width: 100%; */
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;/* Espace entre logo et menu/auth */
+    background: #ffffff;
+    border-bottom: 2px solid #d4e4eb;
+    /* text-align: center; */
+}
+
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #003347;
+}
+
+
+/* Par défaut, on cache le menu principal et les boutons d'auth */
+/* .menu, .auth {
+    display: none;
+} */
+/* Ajout d'une icône pour le menu mobile (à afficher plus tard en HTML/JS) */
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    color: #0c6375;
+    cursor: pointer;
+
+    /* display: none;  *//* Cache l'icône de menu sur Desktop */
+    /* display: block;  *//* Affiche l'icône de menu sur mobile */
+    /* font-size: 24px;
+    color: #0c6375;
+    cursor: pointer; */
+}
+
+
+.menu  {
+   display: flex;
+   gap: 20px;
+   background-color: #0c6375;
+    border-radius: 5px;
+      padding: 10px;
+      justify-content: center;
+      align-items: center;
+    /* background-color: #0c6375;
+    padding: 8px 18px;
+    margin: 0 6px;
+    border-radius: 6px;
+    font-size: 14px; */
+}
+.menu a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.auth .link {
+    color: #0c6375;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: 600;
+}
+.auth .link:hover {
+    text-decoration: underline;
+}
+ /* .hero-img{
+    display: flex;
+    justify-content: right;
+ } */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+    /* text-align: center;
+     justify-content: center; */
+     padding: 20vh 5vw;
+     /* padding: 120px 40px; */
+
+     
+    
+    
+
+}
+
+.hero-text h3 {
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.brand {
+    font-size: 48px;
+    color: #0c6375;
+    margin-top: 0;
+}
+
+.hero-text p {
+    color: #003347;
+    line-height: 1.5;
+    font-size: 24px;
+}
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;     /* Centre le texte dans la colonne */
+    height: 100%;
+    position: relative;
+}
+
+.hero-buttons {
+    /* margin-top:150px; */
+    display: flex;
+    gap: 20px;
+    justify-content: right;
+    margin-left: 90px;
+    position: absolute; 
+    bottom: -150px;
+    /* Descend les boutons en bas */
+    left: 60%;
+       
+    
+}
+
+
+.btn {
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+     font-size: 20px;
+     width: 200px;
+}
+
+.btn.primary {
+    background-color: #0c6375;
+    color: white;
+}
+
+.btn.primary:hover {
+    background-color: #074e5a;
+}
+
+.btn.outline {
+    border: 2px solid #0c6375;
+    color: #0c6375;
+    background: none;
+}
+
+.btn.outline:hover {
+    background-color: #0c6375;
+    color: white;
+}
+
+.arrow {
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+/* IMAGE */
+.hero-img img {
+    max-width: 100%;
+    height: auto;
+    /* width: 420px; */
+}
+
+/* Section générale */
+.about-section {
+    background-color: #0c5e72; /* Bleu similaire à l'image */
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Contenu centré */
+.about-section .content {
+    max-width: 850px;
+    color: white;
+}
+
+/* Titre */
+.about-section h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+/* Sous-titre */
+.about-section h3 {
+    font-size: 18px;
+    line-height: 1.6;
+    font-weight: 400;
+    opacity: 0.9;
+    margin-bottom: 40px;
+}
+
+/* Paragraphe principal */
+.about-section p {
+    font-size: 15px;
+    line-height: 1.8;
+    opacity: 0.9;
+}
+
+
+/* -------- TITRES -------- */
+
+h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #0c6375;
+    margin-bottom: 10px;
+}
+
+.separator {
+    width: 125px;
+    height: 7px;
+    background-color: #0c6375;
+    margin: 0 auto 40px auto;
+    border-radius: 4px;
+}
+
+/* -------- PARTENAIRES -------- */
+
+.partners-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.partners-box {
+    background-color: #e1f3f8;
+    padding: 40px;
+    border-radius: 20px;
+    width: 70%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.partners-logos {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    width: 70%;
+}
+
+.partners-logos img {
+    width: 120px;
+}
+
+/* -------- FLECHES -------- */
+
+.arrow-btn {
+    border: none;
+    background: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: #0c6375;
+}
+
+
+.arrow-btn:hover {
+    color: #074e5a;
+}
+
+/* -------- TEMOIGNAGES -------- */
+
+.trust-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.testimonials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+
+   
+}
+
+/* -------- CARTES -------- */
+ 
+.card {
+    width: 200px;
+    border: 1px solid #bcd8df;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    
+}
+
+ .avatar {
+    width:80px;
+    height:80px;
+    object-fit:cover ;
+    /* margin-bottom: 15px; */
+    margin-top: -70px;
+
+    
+}
+
+ .card h3 {
+    margin-bottom: 5px;
+    font-weight: bold; 
+    color: #333;    
+} 
+
+.job {
+    color: #333;
+    /* font-weight: *bold; */
+    margin-bottom: 12px;
+}   
+
+ .text {
+    font-size: 14px;
+    color: #444;
+    line-height: 1.6;
+    text-align: left;
+    width:170px ;
+
+
+} 
+
+
+/* -------- CONTACT -------- */
+
+.contact-section {
+    text-align: center;
+    padding: 40px 0;
+}
+
+ .titre-contact {
+    font-size: 32px;
+    color: #054f63;
+    margin-bottom: 20px;
+    position: relative;
+    content: "";
+
+}
+
+ .titre-contact::after {
+    /* content: "";       */
+    /* display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #054f63;
+    margin: 10px auto 0;
+    border-radius: 2px; */
+}
+
+.contact-container {
+    width: 50%;
+    max-width: 700px;
+    background-color: #0f6073;
+    padding: 40px;
+    margin: 0 auto;
+    border-radius: 4px;  
+ } 
+
+  form {
+    display: flex;
+     flex-direction: column;
+     gap: 12px;  
+} 
+
+label {
+    color: white;
+    font-size: 14px;
+    text-align: left;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 4px;
+    border: none;
+    font-size: 14px;
+    background-color: #f2f2f2;
+}
+
+
+.footer {
+    background: #050E11;      /* fond noir profond */
+    color: #ffffff;
+    padding: 60px 50px 30px;
+    /* font-family: "Poppins", sans-serif; */
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    margin-bottom: 40px;
+    
+}
+ .footer-col {
+    width: 21%;
+} 
+
+.footer-col h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.footer-col p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* --- Icônes verticales à droite --- */
+ .footer-social-right {
+    display: flex;
+    align-items: center;
+    
+} 
+
+ .social-icons.vertical {
+    list-style: none;
+    padding: 0;
+    margin: auto;
+    
+    background-color: #e1f3f8;
+    padding: 5px;
+    /* color: #0c6375; */
+} 
+
+.social-icons.vertical li {
+    margin: 8px 0;
+}
+
+/* .social-icons.vertical a {
+    color: #00A6B2;      
+    font-size: 20px;
+
+} */
+
+/* --- Icônes centrées en bas --- */
+ .footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.footer-social-center {
+    margin-bottom: 15px;
+}
+
+ .social-icons.horizontal {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin: auto;
+    background-color: #e1f3f8;
+    width: 10%;
+    padding: 5px;
+
+} 
+
+
+
+/* --- TABLETTE (Max-width 1024px) --- */
+@media (max-width: 1024px) {
+    
+
+    /* Navbar */
+
+    .menu-toggle {
+     
+         cursor: pointer;
+         display: block; 
+        
+    }
+    .menu a {
+        font-size: 18px;
+    }
+    .auth .link {
+        margin-left: 12px;
+    }
+
+    /* Hero */
+    .hero {
+        margin: 50px 20px;
+        padding: 40px 20px;
+    }
+
+    .hero-text {
+        max-width: 55%;
+    }
+
+    .brand {
+        font-size: 40px;
+    }
+
+    .hero-img img {
+        width: 350px;
+    }
+
+    .hero-buttons {
+        position: static !important;
+        justify-content: center;
+        margin-top: 30px;
+    }
+    
+
+    /* Partenaires */
+    .partners-box {
+        width: 90%;
+        padding: 30px 15px;
+    }
+
+    .partners-logos {
+        gap: 40px;
+    }
+
+    .partners-logos img {
+        width: 100px;
+    }
+
+    /* Témoignages */
+    .testimonials {
+        gap: 20px;
+    }
+
+    .card {
+        width: 200px;
+    }
+
+    /* Contact */
+    .contact-container {
+        width: 75%;
+    }
+}
+
+/* --- MOBILE (Max-width 768px) --- */
+@media (max-width: 768px) {
+    
+    /* Général */
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    /* --- NAVBAR (Mobile) --- */
+    .menu-toggle {
+     
+         cursor: pointer;
+         display: block; 
+        /* Affiche l'icône de menu */
+        /* order: 2;  */
+        /* Place le toggle après le logo */
+    }
+    /* Règle magique CSS : Lorsque la checkbox est cochée, 
+       on cible les éléments frères qui suivent (le menu et l'auth) 
+       et on leur applique display: flex. */
+    .menu-checkbox:checked ~ .menu {
+        display: flex;
+    }
+
+    .menu-checkbox:checked ~ .auth {
+        display: flex;
+        flex-direction: column;
+        padding: 10px 20px;
+        background-color: #074e5a;
+        gap: 10px;
+        width: 100%; /* S'assurer qu'il prend toute la largeur */
+    }/* Le menu et l'auth doivent être des éléments frères/voisins 
+       immédiats de la checkbox dans l'HTML pour que cela fonctionne. */
+
+       
+       
+
+    .menu {
+        /* Par défaut, cacher le menu sur mobile */
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 62px; /* Sous la navbar */
+        left: 0;
+        width: 100%;
+        background-color: #074e5a;
+        z-index: 10;
+        border-radius: 0;
+        padding: 10px 0;
+    }
+
+    .menu a {
+        padding: 10px 20px;
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .auth {
+        /* Déplacer les liens d'auth dans le menu ou les cacher/afficher selon votre logique JS */
+        display: none;
+        order: 1; /* Permet de le positionner correctement si on le réaffiche */
+    }
+    
+    /* Pour simuler le comportement du menu ouvert, vous pourriez ajouter une classe 'active' avec JS */
+    /* .menu.active {
+        display: flex;
+    } */
+
+    /* --- HERO (Mobile) --- */
+    .hero {
+        flex-direction: column;
+        margin: 50px 0;
+        padding: 0 20px;
+        text-align: center; /* Centre le contenu dans la colonne */
+        
+    }
+
+    .hero-text {
+        max-width: 100%;
+        margin-bottom: 40px;
+        text-align: center;
+        
+    }
+
+    /* .hero-buttons {
+        justify-content: center;
+        flex-direction: column;
+        width: 100%;
+    } */
+
+    .hero-buttons {
+        position: static !important;
+        margin-top: 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-img img {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    /* --- ABOUT (Mobile) --- */
+    .about-section h1 {
+        font-size: 36px;
+    }
+
+    /* --- PARTENAIRES (Mobile) --- */
+    .partners-box {
+        flex-direction:  column; /* Empile les éléments */
+        width: 90%;
+        padding: 20px;
+    }
+
+    .partners-logos {
+        flex-wrap: wrap; /* Permet aux logos de passer à la ligne */
+        justify-content: center;
+        flex-direction:  column; /* Empile les éléments */
+        align-items: center;
+
+        gap: 30px;
+        width: 100%;
+        margin: 20px 0;
+    }
+
+    .partners-logos img {
+        width: 80px;
+    }
+
+    .arrow-btn {
+        display: none;
+         /* Cache les flèches pour le moment */
+    }
+
+    /* --- TEMOIGNAGES (Mobile) --- */
+    .testimonials {
+        flex-direction: column;
+        gap: 60px; /* Plus d'espace entre les cartes empilées */
+    }
+
+    .card {
+        width: 80%;
+        max-width: 300px;
+        margin: auto;
+    }
+
+    /* --- CONTACT (Mobile) --- */
+    .contact-container {
+        width: 90%;
+        padding: 30px;
+    }
+
+    /* --- FOOTER (Mobile) --- */
+    .footer {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+        margin-bottom: 20px;
+    }
+
+    .footer-col {
+        width: 100%; /* Prend toute la largeur */
+        text-align: center;
+    }
+
+    /* Afficher les icônes horizontales, cacher les verticales */
+    .footer-social-center {
+        display: block;
+    }
+
+    .footer-social-right {
+        display: flex;
+        justify-content: center;
+
+    }
+    
+
+    .social-icons.horizontal {
+        width: 70%;
+        max-width: 250px;
+    }
+}
+
+
+
+
+
+/* 
+.social-icons.horizontal a {
+    color: #00A6B2;
+    font-size: 22px;
+}  */
+/* 
+.footer-bottom p {
+    font-size: 13px;
+    opacity: 0.7;
+} */
+
+/* --- Responsive --- */
+/* @media (max-width: 900px) {
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-col {
+        width: 100%;
+    }
+
+    .footer-social-right {
+        align-self: center;
+        margin-top: 20px;
+    }
+        
+} */
+
+
+
+
+
+
